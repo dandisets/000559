@@ -48,8 +48,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 14752597159183
-  numberOfFiles: 4420
+  numberOfBytes: 14752518571419
+  numberOfFiles: 4422
   numberOfSubjects: 69
   schemaKey: AssetsSummary
   species:
@@ -62,11 +62,11 @@ assetsSummary:
   variableMeasured:
   - ImagingPlane
   - OpticalChannel
-  - Position
   - CompassDirection
+  - Position
+  - ProcessingModule
   - OptogeneticSeries
   - SpatialSeries
-  - ProcessingModule
   - OptogeneticStimulusSite
   - RoiResponseSeries
 citation: Markowitz, Jeffrey E.; Gillis, Winthrop; Jay, Maya; Wood, Jeffrey; Harris,
