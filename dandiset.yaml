@@ -48,8 +48,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 14753193591022
-  numberOfFiles: 4820
+  numberOfBytes: 14754054878516
+  numberOfFiles: 4822
   numberOfSubjects: 69
   schemaKey: AssetsSummary
   species:
