@@ -33,9 +33,9 @@ assetsSummary:
   approach:
   - name: microscopy approach; cell population imaging
     schemaKey: ApproachType
-  - name: behavioral approach
-    schemaKey: ApproachType
   - name: optogenetic approach
+    schemaKey: ApproachType
+  - name: behavioral approach
     schemaKey: ApproachType
   dataStandard:
   - identifier: RRID:SCR_015242
@@ -48,8 +48,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 14754054878516
-  numberOfFiles: 4822
+  numberOfBytes: 14754200069345
+  numberOfFiles: 4823
   numberOfSubjects: 69
   schemaKey: AssetsSummary
   species:
@@ -63,12 +63,12 @@ assetsSummary:
   - ImagingPlane
   - OpticalChannel
   - ProcessingModule
+  - RoiResponseSeries
   - OptogeneticStimulusSite
-  - SpatialSeries
-  - CompassDirection
   - Position
   - OptogeneticSeries
-  - RoiResponseSeries
+  - CompassDirection
+  - SpatialSeries
 citation: Markowitz, Jeffrey E.; Gillis, Winthrop; Jay, Maya; Wood, Jeffrey; Harris,
   Ryley W.; Cieszkowski, Robert; Scott, Rebecca; Brann, David; Koveal, Dorothy; Kula,
   Tomasz; Weinreb, Caleb; Osman, Mohammed Abdal Monium ; Pinto, Sandra Romero ; Uchida,
