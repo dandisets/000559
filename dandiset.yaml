@@ -44,12 +44,12 @@ assetsSummary:
   measurementTechnique:
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  - name: behavioral technique
-    schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 14752518571419
-  numberOfFiles: 4422
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 14752762441381
+  numberOfFiles: 4579
   numberOfSubjects: 69
   schemaKey: AssetsSummary
   species:
@@ -62,12 +62,12 @@ assetsSummary:
   variableMeasured:
   - ImagingPlane
   - OpticalChannel
+  - ProcessingModule
+  - OptogeneticStimulusSite
+  - SpatialSeries
   - CompassDirection
   - Position
-  - ProcessingModule
   - OptogeneticSeries
-  - SpatialSeries
-  - OptogeneticStimulusSite
   - RoiResponseSeries
 citation: Markowitz, Jeffrey E.; Gillis, Winthrop; Jay, Maya; Wood, Jeffrey; Harris,
   Ryley W.; Cieszkowski, Robert; Scott, Rebecca; Brann, David; Koveal, Dorothy; Kula,
